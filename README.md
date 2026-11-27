@@ -1,8 +1,8 @@
 # Hi there, I'm Ali Moradi (Aliken) 👋
 
-[![Website](https://img.shields.io/badge/Portfolio-Aliken--me.github.io-0284c7?style=flat-square&logo=googlechrome&logoColor=white)](https://Aliken-me.github.io)
+[![Website](https://img.shields.io/badge/Portfolio-Aliken.me-0284c7?style=flat-square&logo=googlechrome&logoColor=white)](https://Aliken.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aliken-0077b5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Aliken)
-[![Email](https://img.shields.io/badge/Email-ali.morad%40sharif.edu-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ali.morad@sharif.edu)
+[![Email](https://img.shields.io/badge/Email-alimoradi%40aliken.me-d14836?style=flat-square&logo=gmail&logoColor=white)](mailto:AliMoradi@aliken.me)
 
 Space Systems Engineer and M.Sc. candidate at **Sharif University of Technology**. Passionate about small satellite missions, scientific payload integration, orbital mechanics simulation, and embedded flight firmware.
 
@@ -13,7 +13,7 @@ Space Systems Engineer and M.Sc. candidate at **Sharif University of Technology*
 - 🔭 **Active Mission:** Assistant System Engineer & Payload Designer for the **[SPARCS 3U CubeSat Mission](https://github.com/SPARCS-Mission)** (APSCO).
 - 🔬 **Master's Thesis:** Nonlinear optimal trajectory control & continuous-thrust deorbiting via Koopman operator representation and HJB approximation.
 - 💡 **Engineering Domains:** CubeSat Subsystems (OBC, EPS, Comms), Electrodynamic Tether (EDT) payloads, and Radiation Dosimetry instrumentation.
-- 🌐 **Portfolio & Missions:** Explore my interactive portfolio at [Aliken-me.github.io](https://Aliken-me.github.io).
+- 🌐 **Portfolio & Missions:** Explore my interactive portfolio at [Aliken.me](https://Aliken.me).
 
 ---
 
